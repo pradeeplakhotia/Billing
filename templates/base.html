@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing System</title>
+
+    <!-- ✅ CSS link -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <h1>Billing System</h1>
+            <div id="clock"></div>
+        </div>
+
+        <nav>
+            <!-- Navigation temporarily disabled -->
+            <a href="#">Home</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        {% block content %}
+        <h2>Welcome to the Billing System</h2>
+        <p>This is your homepage. You can add forms, dashboards, and reports later.</p>
+        {% endblock %}
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; {{ now|default:2025 }} Billing System</p>
+    </footer>
+
+    <!-- ✅ JS link -->
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>
