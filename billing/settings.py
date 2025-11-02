@@ -30,9 +30,17 @@ SECRET_KEY = 'django-insecure-iy@ifbet&(=+#ut7+r_axiq5v!u+mf2v*kgkhd$3m&4b1y6!ck
 #DEBUG = True
 #ALLOWED_HOSTS = []
 
-DEBUG = False
-ALLOWED_HOSTS = ['your-domain.com', 'yourusername.pythonanywhere.com', '127.0.0.1']
+DEBUG = True
+ALLOWED_HOSTS = ['pradeeplakhotia63.pythonanywhere.com', '127.0.0.1', 'localhost']
 # Application definition
+
+# Static files (CSS, JavaScript, Images)
+# https://docs.djangoproject.com/en/5.2/howto/static-files/
+
+
+STATIC_URL = '/static/'
+STATICFILES_DIRS = [BASE_DIR / 'static']
+STATIC_ROOT = BASE_DIR / "staticfiles"
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -121,13 +129,7 @@ USE_I18N = True
 USE_TZ = True
 
 
-# Static files (CSS, JavaScript, Images)
-# https://docs.djangoproject.com/en/5.2/howto/static-files/
 
-
-STATIC_URL = '/static/'
-STATICFILES_DIRS = [BASE_DIR / 'static']
-STATIC_ROOT = BASE_DIR / "staticfiles"
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
